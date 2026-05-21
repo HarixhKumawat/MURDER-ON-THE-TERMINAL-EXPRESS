@@ -41,10 +41,11 @@ Unlike typical terminal scripts that spam `print()` or call `clear` (which cause
 
 Follow these simple steps to launch the cinematic mystery game:
 
-### 1. Open your Terminal
-Open your terminal application and navigate to the project directory:
+### 1. Clone & Navigate to the Project
+Clone the repository and navigate into the project directory:
 ```bash
-cd "/Users/harixh/Documents/lolxd/MURDER ON THE TERMINAL EXPRESS"
+git clone https://github.com/HarixhKumawat/MURDER-ON-THE-TERMINAL-EXPRESS.git
+cd MURDER-ON-THE-TERMINAL-EXPRESS
 ```
 
 ### 2. Run the Script
